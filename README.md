@@ -48,5 +48,5 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | [K02_SabahBalau_ArtikelMediaMassa.pdf](K02_SabahBalau_ArtikelMediaMassa.pdf) | Artikel media massa |
 | [K02_SabahBalau_SuratPernyataanPublikasi.pdf](K02_SabahBalau_SuratPernyataanPublikasi.pdf) | Surat pernyataan bersama publikasi kegiatan di media massa |
 | [K02_SabahBalau_DokumenPenggunaanAI.pdf](K02_SabahBalau_DokumenPenggunaanAI.pdf) | Pengungkapan penggunaan kecerdasan buatan (AI) |
-| [K02_SabahBalau_UserGuide.pdf](User Guide) | Panduan pengguna pengelolaan website untuk staf sekolah |
+| (https://github.com/Kepinn-12/kapsel-kelompok02-sabah-balau/tree/dc985f18edb15139f05bba453252e3e87019eb7c/User%20Guide) | Panduan pengguna pengelolaan website untuk staf sekolah |
 | [K02_SabahBalau_LogbookDanLaporanProgres.pdf](K02_SabahBalau_LogbookDanLaporanProgres.pdf) | Logbook individu dan laporan progres kelompok |
