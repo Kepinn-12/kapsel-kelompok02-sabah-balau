@@ -25,6 +25,7 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Demonstrasi Produk | https://youtu.be/8Ioju0l4YUE |
 | Repositori produk | https://github.com/dzhark12/E-LayanBot.git |
 | Artikel media massa | https://www.kompasiana.com/079_adityakristiannovalino7332/6ae2b59ded641536371bec15/ajukan-surat-desa-lewat-whatsapp-mahasiswa-itera-rancang-layanan-whatsapp#goog_rewarded |
+| Artikel ilmiah | https://www.academia.edu/184377000/Implementasi_E_LAYAN_DESA_Chatbot_WhatsApp_dan_Otomatisasi_Surat_Menyurat_untuk_Peningkatan_Pelayanan_Publik_di_Desa_Sabah_Balau |
 | Folder luaran kelompok | [Dokumentasi kegiatan (PDF)](K02_SabahBalau_Dokumentasi.pdf) |
 | Video logbook Erhan Kurniawan | https://youtu.be/KNbZndTKsrI |
 | Video logbook Dzaky Faris Al Faqih | https://youtu.be/coZ5ubFno4I |
@@ -32,7 +33,6 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Video logbook Feldy | https://youtu.be/JvMvkFkoCuw |
 | Video logbook Jhon Kevin H. Tambun | https://youtu.be/0_7gGDDK2Ak |
 | Video logbook Yabes Situmorang | https://youtu.be/AWbqG_hz8sc?si=Q4_JMHJrfrapTk-g |
-| Artikel ilmiah | https://www.academia.edu/184377000/Implementasi_E_LAYAN_DESA_Chatbot_WhatsApp_dan_Otomatisasi_Surat_Menyurat_untuk_Peningkatan_Pelayanan_Publik_di_Desa_Sabah_Balau |
 
 ## Berkas dalam repositori ini
 
@@ -47,7 +47,7 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | [K02_SabahBalau_ArtikelMediaMassa.pdf](K02_SabahBalau_ArtikelMediaMassa.pdf) | Artikel media massa |
 | [K02_SabahBalau_SuratPernyataanPublikasi.pdf](K02_SabahBalau_SuratPernyataanPublikasi.pdf) | Surat pernyataan bersama publikasi kegiatan di media massa |
 | [K02_SabahBalau_DokumenPenggunaanAI.pdf](K02_SabahBalau_DokumenPenggunaanAI.pdf) | Pengungkapan penggunaan kecerdasan buatan (AI) |
-| (https://github.com/Kepinn-12/kapsel-kelompok02-sabah-balau/tree/dc985f18edb15139f05bba453252e3e87019eb7c/User%20Guide) | Panduan pengguna pengelolaan website untuk staf sekolah |
+| (https://github.com/Kepinn-12/kapsel-kelompok02-sabah-balau/tree/dc985f18edb15139f05bba453252e3e87019eb7c/User%20Guide) | Panduan pengguna dari sisi admin dan pemohon |
 | [K02_SabahBalau_LogbookDanLaporanProgres.pdf](K02_SabahBalau_LogbookDanLaporanProgres.pdf) | Logbook individu dan laporan progres kelompok |
 
 ## Kuesioner pengujian chatbot
