@@ -50,3 +50,10 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | [K02_SabahBalau_DokumenPenggunaanAI.pdf](K02_SabahBalau_DokumenPenggunaanAI.pdf) | Pengungkapan penggunaan kecerdasan buatan (AI) |
 | (https://github.com/Kepinn-12/kapsel-kelompok02-sabah-balau/tree/dc985f18edb15139f05bba453252e3e87019eb7c/User%20Guide) | Panduan pengguna pengelolaan website untuk staf sekolah |
 | [K02_SabahBalau_LogbookDanLaporanProgres.pdf](K02_SabahBalau_LogbookDanLaporanProgres.pdf) | Logbook individu dan laporan progres kelompok |
+
+## Kuesioner pengujian chatbot
+
+| Tahap | Kuesioner | Respons |
+| --- | --- | --- |
+| Sebelum penggunaan chatbot | [Kuesioner sebelum (PDF)](PENGUJIAN%20SEBELUM%20PRODUK%20CHATBOT%20DESA%20SABAH%20BALAU.pdf) | [Respons sebelum (PDF)](Pengujian%20Sebelum%20Produk%20Chatbot%20Desa%20Sabah%20Balau%20%28Responses%29%20-%20Google%20Sheets.pdf) |
+| Setelah penggunaan chatbot | [Kuesioner setelah (PDF)](PENGUJIAN%20SETELAH%20PRODUK%20CHATBOT%20DESA%20SABAH%20BALAU.pdf) | [Respons setelah (PDF)](Pengujian%20Setelah%20Produk%20Chatbot%20Desa%20Sabah%20Balau%20%28Responses%29%20-%20Google%20Sheets.pdf) |
