@@ -25,8 +25,7 @@ Dosen pengampu: Ilham Firman Ashari, S.Kom., M.T.
 | Demonstrasi Produk | https://youtu.be/8Ioju0l4YUE |
 | Repositori produk | https://github.com/dzhark12/E-LayanBot.git |
 | Artikel media massa | https://www.kompasiana.com/079_adityakristiannovalino7332/6ae2b59ded641536371bec15/ajukan-surat-desa-lewat-whatsapp-mahasiswa-itera-rancang-layanan-whatsapp#goog_rewarded |
-| Folder lampiran |  |
-| Folder luaran kelompok |  |
+| Folder luaran kelompok | [Dokumentasi kegiatan (PDF)](K02_SabahBalau_Dokumentasi.pdf) |
 | Video logbook Erhan Kurniawan | https://youtu.be/KNbZndTKsrI |
 | Video logbook Dzaky Faris Al Faqih | https://youtu.be/coZ5ubFno4I |
 | Video logbook Aditya Kristian Novalino | https://youtu.be/n6uhm2dOUk4 |
